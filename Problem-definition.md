@@ -1,4 +1,4 @@
-Welcome to the PICK-AND-PLACE-ROBOT wiki!
+
 ![](![table 1](https://user-images.githubusercontent.com/42794134/46027574-0ae85280-c0a3-11e8-9a55-4dfd6e63b93c.PNG) ![table 2](https://user-images.githubusercontent.com/42794134/46027752-74686100-c0a3-11e8-9f0f-cda0aa420279.PNG)  
 Obtain the information through basic survey and customer interaction and arrive at requirements  ![table3](https://user-images.githubusercontent.com/42794134/46028169-b7770400-c0a4-11e8-9c44-6e7ae180c5ee.PNG) 
 
